@@ -1,7 +1,6 @@
 from django.db import models
 
 class Customer(models.Model):
-    name = models.CharField(max_length=100)
     full_name = models.CharField(max_length=100)
     email = models.EmailField()
     account_number = models.CharField(max_length=12, unique=True, blank=True, null=True) # Introducing new field
