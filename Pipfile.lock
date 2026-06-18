@@ -1,11 +1,10 @@
 {
     "_meta": {
         "hash": {
-            "sha256": "da452117375f5244b00bfe0c1b27be3f66db7353e4e90453e10975c26b3683d6"
+            "sha256": "1d824dfb7e1efaa95eefc090ec048bd1e901b57997b98d5b8319268f04f72176"
         },
         "pipfile-spec": 6,
         "requires": {
-            "python_full_version": "3.13.13",
             "python_version": "3.13"
         },
         "sources": [
@@ -27,12 +26,12 @@
         },
         "django": {
             "hashes": [
-                "sha256:9d58a7cb49244e74c8e161d5e403a46d6209f1009ba40f5a66d6aa0d0786a8f0",
-                "sha256:bc6d6872e98a2864c836e42edd644b362db311147dd5aa8d5b82ba7a032f5269"
+                "sha256:25148b1194c47c2e685e5f5e9c5d59c78b075dfd282cb9618861ba6c1708f4d2",
+                "sha256:ad03916ba59523d781ae5c3f631960c23d69a9d9c43cecda52fc23b47e953713"
             ],
             "index": "pypi",
             "markers": "python_version >= '3.12'",
-            "version": "==6.0.5"
+            "version": "==6.0.6"
         },
         "sqlparse": {
             "hashes": [
