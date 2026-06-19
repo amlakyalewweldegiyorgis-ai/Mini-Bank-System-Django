@@ -22,7 +22,8 @@ Follow these steps to run the Mini Bank System locally on your machine:
 ### 1. Prerequisites
 Ensure you have **Python 3.13** and **Pipenv** installed on your system.
 
+
 ### 2. Clone the Repository
 ```bash
-git clone [https://github.com/YOUR_USERNAME/YOUR_REPOSITORY_NAME.git](https://github.com/YOUR_USERNAME/YOUR_REPOSITORY_NAME.git)
-cd YOUR_REPOSITORY_NAME
+git clone [https://github.com/amlakyalewweldegiyorgis-ai/Mini-Bank-System-Django.git](https://github.com/amlakyalewweldegiyorgis-ai/Mini-Bank-System-Django.git)
+cd Mini-Bank-System-Django
