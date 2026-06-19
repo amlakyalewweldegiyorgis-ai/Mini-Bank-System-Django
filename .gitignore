@@ -1,0 +1,10 @@
+# Environments
+.venv/
+virtualenvs/
+
+# Databases
+db.sqlite3
+
+# Python caches
+__pycache__/
+*.pyc
